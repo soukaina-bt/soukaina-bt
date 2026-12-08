@@ -1,9 +1,14 @@
 <div align="center">
 
-# Hi there, I'm Soukaina  👋
+<div align="center">
 
-### AI & Data Engineering Student | Software Developer
+<h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=2500&pause=800&color=3987D6&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Soukaina+Batouli+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!" alt="Typing SVG" />
+</h1>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8A63D2&center=true&vCenter=true&width=750&lines=AI+%26+Data+Engineering+Student;Software+Developer;Passionate+about+Artificial+Intelligence+%26+Data" alt="Dynamic subtitle" />
+
+</div>
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=3978B8&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Exploring+Artificial+Intelligence;Building+Data-Driven+Solutions;Learning+and+Building+Every+Day" alt="Typing SVG" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="80%" />
@@ -22,7 +27,18 @@
 - 🧠 Working on NLP, LLMs and RAG-based systems.
 - ⚙️ Interested in Big Data, Distributed Systems and Data Engineering.
 
-> "Great things are built one step at a time. Keep learning, keep creating."
+<div align="center">
+
+### ✨ My Philosophy
+
+<p>
+  <i>
+    "Driven by curiosity, inspired by innovation,
+    and always learning to turn ideas into meaningful solutions."
+  </i>
+</p>
+
+</div>
 
 ## 🛠️ Tech Stack & Tools
 
@@ -58,47 +74,6 @@
   <img src="https://skillicons.dev/icons?i=vscode,idea,postman,anaconda" alt="Development tools" />
 </p>
 
-## 🚀 Featured Projects
-
-### ⚖️ Juris-IA Maroc – Legal RAG Assistant
-An intelligent conversational assistant for the Moroccan Penal Code.
-
-- Retrieval-Augmented Generation (RAG).
-- Multilingual embeddings and semantic search.
-- ChromaDB vector database and BGE reranking.
-- Streamlit interface with Groq LLM integration.
-
-**Technologies:** Python, Streamlit, ChromaDB, Transformers, RAG, Groq.
-
-### 🧠 Tweet Author Classification
-A machine learning project for identifying tweet authors.
-
-- Classification of Donald Trump and Hillary Clinton tweets.
-- TF-IDF, SVM and traditional machine learning models.
-- DistilBERT embeddings and fine-tuning.
-- Interactive prediction interface with Streamlit.
-
-**Technologies:** Python, NLP, Scikit-learn, DistilBERT, Streamlit.
-
-### 📊 Port Manager – Business Intelligence Platform
-A BI and decision-support platform developed during my internship at ANP.
-
-- Data management and operational monitoring.
-- ETL workflows for data integration.
-- Data warehouse with a dimensional model.
-- Interactive dashboards and reporting.
-
-**Technologies:** React, Python, Oracle, SSIS, Power BI.
-
-### ⚡ Real-Time Data Processing – Lambda Architecture
-An academic project exploring batch and real-time data processing.
-
-- Real-time ingestion using Apache Kafka.
-- Stream processing with Spark Streaming.
-- Batch processing with Hive and Airflow.
-- Comparison of batch and streaming approaches.
-
-**Technologies:** Apache Kafka, Apache Spark, Hive, Airflow.
 
 ## 📊 GitHub Statistics
 
