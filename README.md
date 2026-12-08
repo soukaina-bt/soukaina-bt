@@ -9,7 +9,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8A63D2&center=true&vCenter=true&width=750&lines=AI+%26+Data+Engineering+Student;Software+Developer;Passionate+about+Artificial+Intelligence+%26+Data" alt="Dynamic subtitle" />
 
 </div>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=3978B8&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Exploring+Artificial+Intelligence;Building+Data-Driven+Solutions;Learning+and+Building+Every+Day" alt="Typing SVG" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3" width="80%" />
 
