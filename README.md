@@ -74,19 +74,7 @@
 </p>
 
 
-## 📊 GitHub Statistics
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=soukaina-bt&show_icons=true&theme=default&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=soukaina-bt&layout=compact&theme=default&hide_border=true" alt="Top languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=soukaina-bt&theme=default&hide_border=true" alt="GitHub streak" />
-
-</div>
 
 ## 🐍 My Contribution Snake
 
