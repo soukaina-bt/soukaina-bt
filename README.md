@@ -3,7 +3,7 @@
 <div align="center">
 
 <h1>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=2500&pause=800&color=3987D6&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Soukaina+Batouli+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&duration=2500&pause=800&color=3987D6&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Soukaina+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!" alt="Typing SVG" />
 </h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=8A63D2&center=true&vCenter=true&width=750&lines=AI+%26+Data+Engineering+Student;Software+Developer;Passionate+about+Artificial+Intelligence+%26+Data" alt="Dynamic subtitle" />
@@ -17,7 +17,7 @@
 
 ## 💫 About Me
 
-🎓 Final-year Engineering Student at **ENSA El Jadida**, Morocco.
+🎓 Final-year Engineering Student at **ENSA**, Morocco.
 
 💻 Specializing in Computer Engineering and Emerging Technologies.
 
